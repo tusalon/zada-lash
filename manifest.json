@@ -1,0 +1,22 @@
+{
+  "name": "Zada-lash 🧚🏻‍♀️",
+  "short_name": "Zada-lash",
+  "description": "Uñas y belleza - Tu espacio de cuidado personal",
+  "start_url": "/zada-lash/",
+  "scope": "/zada-lash/",
+  "display": "standalone",
+  "background_color": "#ec4899",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "/zada-lash/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/zada-lash/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
